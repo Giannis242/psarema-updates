@@ -1,0 +1,1 @@
+import{xn as e,yn as t}from"./index-CQXjZyK1.js";import{E as n,i as r}from"./notify-lMiK787b.js";n(e),t.ready.then(()=>r(),()=>{});

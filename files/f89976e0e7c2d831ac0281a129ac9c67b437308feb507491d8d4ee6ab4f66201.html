@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Scripts and workers only from the app itself: no inline script, no eval, no blob:. MapLibre's worker needs no more than that when it is
+     given as a file (setWorkerUrl with a `?worker&url` import). connect-src: every host the app fetches; a new
+     host goes here or it is blocked. Styles may be inline (MapLibre's controls, Preact's style=). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' blob: https://api.open-meteo.com https://marine-api.open-meteo.com https://s3.waw3-1.cloudferro.com https://stac.marine.copernicus.eu https://giannis242.github.io https://api.inaturalist.org https://api.gbif.org https://mesonet.agron.iastate.edu https://commons.wikimedia.org https://api.kartaview.org https://eservices.dls.moi.gov.cy https://server.arcgisonline.com https://ibasemaps-api.arcgis.com https://tiles.openseamap.org wss://ais.openwaters.io https://ais.openwaters.io https://*.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<script src="../js/start.js" data-app="next"></script> <!-- first: if the app does not come up, it says so -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a1a19">
+<meta name="color-scheme" content="dark">
+<title>Psarema</title>
+<link rel="icon" href="./assets/favicon-32-BbmYGC_3.png">
+<!-- Android draws behind the system bars and gives their sizes as --safe-* on <html> (MainActivity); env() stays 0 there. html:root wins over tokens.css. -->
+<style>html:root{--top:var(--safe-top,env(safe-area-inset-top,0px));--bottom:var(--safe-bottom,env(safe-area-inset-bottom,0px));background:#1a1a19}</style>
+  <script type="module" crossorigin src="./assets/index-CQXjZyK1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DWeq27n6.css">
+</head>
+<body><div id="app"></div></body>
+</html>
